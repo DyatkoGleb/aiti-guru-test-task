@@ -1,5 +1,9 @@
 # aiti-guru-test-task
 
+Крутится здесь: [https://dyatko.space](https://dyatko.space)
+
+Промпты здесь: [./PROMPTS.md](PROMPTS.md)
+
 SPA на React 18 + TypeScript. Данные берутся с DummyJSON (без своих бэкендов/ключей).
 
 ## Требования

@@ -29,4 +29,3 @@
 - **React Query** — загрузка и поиск товаров: кэш, refetch, состояния loading/error, одна точка запросов.
 - **Fetch** — для API (без добавления axios).
 
-Верстка и классы из исходного HTML/CSS сохранены; добавлены только классы `.table-sort`, `.rating-low` и стили для loader/Toast/modal.
