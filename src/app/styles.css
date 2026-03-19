@@ -1,0 +1,10 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: Inter, sans-serif;
+  --font-cairo: Cairo, sans-serif;
+  --font-mono: 'Roboto Mono', monospace;
+  --color-primary: #242edb;
+  --color-gray-border: #e2e2e2;
+  --color-gray-label: #b2b3b9;
+}
